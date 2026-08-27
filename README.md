@@ -1,9 +1,9 @@
 <p align="center" style="margin-bottom: 0px !important;">
-   <img width="120" height="127" alt="ISDIA软件logo1_lowsize" src="https://github.com/user-attachments/assets/3e7779ef-02c3-4482-b352-0aa9e3040d98" />
+   <img width="120" height="127" alt="ISDIA软件logo1_lowsize" src="https://github.com/user-attachments/assets/a72e17c1-43ec-48f0-ad56-9d4ecd2bb7c4" />
 </p>
 
 # ISDIA v2.0 - DIA Mass Spectrometry Detection Tool
-##You can download ISDIA from https://drive.google.com/drive/folders/1N7xoCPLhhU1GrExnT6hA7oKJcRooHFPp?usp=sharing
+## You can download ISDIA from https://drive.google.com/drive/folders/1N7xoCPLhhU1GrExnT6hA7oKJcRooHFPp?usp=sharing
 
 ## Overview
 
